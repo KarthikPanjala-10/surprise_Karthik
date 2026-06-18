@@ -1,0 +1,12 @@
+file permissions and theory
+pwd      # Show current directory
+ls       # List files
+cd       # Change directory
+mkdir    # Create directory
+rm       # Remove file/folder
+cp       # Copy files
+mv       # Move/Rename files
+cat      # View file contents
+touch    # Create file
+chmod    # Change permissions
+chown    # Change ownership
