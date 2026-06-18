@@ -1,0 +1,7 @@
+-whoami
+-id
+-sudo su <username>
+-sudo adduser <username>
+-chmod <permissions> <file/folder name>
+-cat etc/passwd
+
