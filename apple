@@ -1,0 +1,16 @@
+1.Initialization
+	-git init
+2.configuration 
+	-git config --global user.name "Karthik"
+	-git config --global user.email "karthik@gmail.com"
+3.Add and Commit
+	-git add .
+	-git commit -m "Commit MSG"
+4.connection
+	-git remote add origin <URL>
+5.checking connection 
+	-git remote -v
+6.Pushing & Pulling
+	-git push origin master
+7.Pulling
+	-git pull origin master
