@@ -1,0 +1,7 @@
+-git branch			- to list branches
+-git branch <branch name>	-to create branch 
+-git checkout -b <branch name>	-to create and switch to particular branch
+-git switch <branch name>	-to switch to particular branch
+-git push origin <branch name>	-to push branch
+-git pull origin <branch name>	-to pull branch
+-git branch -r			-to list branches present remotely
